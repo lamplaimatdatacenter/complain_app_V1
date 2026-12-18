@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Lamplaimat Police Data Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b2a5b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" id="fav" type="image/jpeg" href="data:image/jpeg;base64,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">
+<style>
+:root{--bg:#04142a;--card:#0a2342;--card2:#123562;--line:#2a5688;--tx:#f1f6fc;--mut:#9fb6d3;--red:#e50914;--gold:#e8b94a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:'Prompt','Noto Sans Thai',system-ui,sans-serif;font-size:15px;color:var(--tx);background:var(--bg)}
+button,.btn{background:var(--red);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-size:14px;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+button.g{background:var(--card2);border:1px solid var(--line);color:#e4e4e7}button.ok{background:var(--red)}button:disabled{opacity:.45}
+#pub{position:fixed;inset:0;background:linear-gradient(180deg,#06203f 0%,#04142a 55%,#030d1c 100%);background-image:radial-gradient(rgba(120,170,230,.13) 1px,transparent 1px),linear-gradient(180deg,#06203f 0%,#04142a 55%,#030d1c 100%);background-size:18px 18px,100% 100%;background-attachment:local;overflow:auto;padding:0 12px 24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#fff;max-width:560px;margin:12px auto 12px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:22px}
+.top b{font-weight:700;font-size:15px}
+.box{background:var(--card);color:var(--tx);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:28px;padding:18px;border:1px solid var(--line)}
+.box h3{margin:0 0 10px;display:flex;align-items:center;gap:10px;font-size:20px}
+.box h3:before{content:"";width:4px;height:24px;border-radius:3px;background:var(--red);flex-shrink:0}
+.cbox{border-radius:28px;margin:0 auto;max-height:none}.cbox h3{margin:0 0 4px}.sub{color:var(--mut);font-size:13px;margin:0 0 10px}
+.fld{margin:10px 0}.fld label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.fld input,.fld select,.fld textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:14px;font-size:15px;font-family:inherit;background:#06182f;color:var(--tx);outline:0}
+.fld input::placeholder,.fld textarea::placeholder{color:#6b6b75}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--red);box-shadow:0 0 0 2px rgba(229,9,20,.22)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.cbox button.ok{width:100%;padding:13px;font-size:16px;font-weight:600}
+.cbox fieldset{border:1px solid var(--line);border-radius:14px}.cbox legend{font-size:13px;color:var(--mut);padding:0 6px}
+#ctypes label{display:inline-flex;align-items:center;gap:6px;margin:4px 6px 4px 0;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card2);color:var(--tx);font-size:14px}
+#ctypes label:has(input:checked){background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.cbox #ctypes input{width:auto;accent-color:#fff}
+#cmap{height:260px;border-radius:14px;margin-top:8px;display:none;border:1px solid var(--line)}
+#emap{height:260px;border-radius:16px;margin:8px 0;border:1px solid var(--line);z-index:1}
+.emap-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:-2px 0 8px}
+.emap-legend span{display:inline-flex;align-items:center;gap:4px}
+.emap-dot{width:12px;height:12px;border-radius:3px;display:inline-block}
+#cerr{color:#f87171;margin:8px 0}#cdone{display:none;text-align:center}#cnum{font-size:22px;font-weight:700;margin:10px 0;color:var(--gold)}
+.hp{position:absolute;left:-9999px}
+.etabs{display:flex;gap:8px;max-width:560px;margin:0 auto 12px}.etabs button{flex:1;padding:12px 6px;background:var(--card2);color:#cbd5e1;border:1px solid var(--line);border-radius:999px;font-weight:600;font-size:15px}
+#tE.on,#tC.on{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 4px 14px rgba(229,9,20,.35)}
+.etypes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.etypes button{padding:12px 8px;border:1px solid var(--line);background:var(--card2);color:var(--tx);border-radius:14px;font-size:16px;min-height:56px}.etypes button.on{border-color:var(--red);background:rgba(229,9,20,.18);color:#fff;font-weight:700}
+.etypes button:last-child:nth-child(odd){grid-column:1/-1}
+.egps{padding:10px 12px;border-radius:14px;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.4);color:#fcd34d;font-size:14px;margin-bottom:6px;line-height:1.45}
+.egps.ok{background:rgba(22,163,74,.14);border-color:rgba(34,197,94,.45);color:#4ade80}
+.egps.near{background:rgba(249,115,22,.14);border-color:rgba(249,115,22,.5);color:#fdba74}
+.egps.bad{background:rgba(220,38,38,.14);border-color:rgba(239,68,68,.5);color:#fca5a5}
+.egps a{color:inherit}
+#esend{width:100%;background:rgba(229,9,20,.22);color:rgba(255,255,255,.6);font-size:18px;font-weight:700;padding:14px;border:1px solid rgba(229,9,20,.3);border-radius:999px;min-height:54px;box-shadow:none;opacity:1;transition:background .2s,box-shadow .2s}
+#esend .eic{display:inline-block}
+#esend.zin{background:linear-gradient(180deg,#c70d18,#7a0710);color:#fff;border-color:#e50914;box-shadow:0 6px 18px rgba(229,9,20,.45)}
+#esend.zin .eic{animation:eblink 1s steps(1,end) infinite}
+@keyframes eblink{0%,100%{opacity:1;filter:drop-shadow(0 0 6px #ff4d4d)}50%{opacity:.12;filter:none}}
+#enote{min-height:0}#enote a{color:#fca5a5;font-weight:600}
+#emv{display:none;position:fixed;inset:0;z-index:4000;background:#000;flex-direction:column;height:100vh;height:100dvh}#emv.on{display:flex}
+#emh{padding:max(10px,env(safe-area-inset-top)) 14px 10px;background:linear-gradient(180deg,#7f1d1d,#4c1010);color:#fff;font-weight:700;line-height:1.4;font-size:15px;border-bottom:1px solid #b91c1c}#emh a{color:#fff}#emm{flex:1;min-height:38vh}
+#emb{background:var(--card);color:var(--tx);padding:14px 14px calc(14px + env(safe-area-inset-bottom));max-height:48vh;max-height:48dvh;overflow:auto;border-top:1px solid var(--line);border-radius:24px 24px 0 0}
+#emb a{color:#7cb3ff}
+.emst{font-size:22px;font-weight:800;margin:0 0 6px}.emcall{font-size:18px;line-height:1.9}
+.emcall a{display:inline-block;padding:6px 0}
+.eb{display:inline-block;padding:12px 16px;margin:4px 4px 0 0;border:0;border-radius:999px;background:#2563eb;color:#fff;font-size:15px;text-decoration:none;min-height:44px}.eb.er{background:var(--red)}.eb.eg{background:var(--card2);border:1px solid var(--line)}.eb.eo{background:#16a34a}.eb.big{width:100%;font-size:20px;padding:16px}
+.emdot{position:relative;width:18px;height:18px;border-radius:50%;background:#dc2626;border:2px solid #fff}.emdot:after{content:"";position:absolute;inset:-2px;border-radius:50%;background:#dc2626;animation:emp 1.2s infinite}
+@keyframes emp{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3);opacity:0}}@media (prefers-reduced-motion:reduce){.emdot:after{animation:none}}
+.emcar{width:16px;height:16px;border-radius:50%;background:#2563eb;border:2px solid #fff}.emcar.emme{background:#16a34a}
+#ebx input,#ebx textarea,#emb input,#emb select{font-size:16px}
+#emm .leaflet-tooltip{font-size:12px;width:max-content;max-width:60vw;white-space:normal}
+@media (max-width:380px){.etypes{grid-template-columns:1fr}.emst{font-size:20px}}
+
+/* ===== แท็บแบบแฟ้ม: เส้นขอบแท็บที่เลือกต่อเนื่องเป็นเส้นขอบการ์ดด้านล่าง ===== */
+#pub{--acc:var(--red)}
+.top{border-color:#3d6ea6;box-shadow:0 0 0 1px rgba(232,185,74,.18),0 6px 18px rgba(0,0,0,.45)}
+.etabs{gap:6px;margin:0 auto;position:relative;z-index:2;align-items:flex-end}
+.etabs button{border-radius:20px 20px 0 0;border:1.5px solid var(--line);border-bottom:0;background:var(--card2);color:#9a9aa6;padding:12px 6px 11px;margin-bottom:0;box-shadow:none;transition:background .15s,color .15s}
+#tE.on,#tC.on{background:var(--acc);color:#fff;border-color:var(--acc);box-shadow:none;padding:15px 6px 13px;margin-bottom:-1.5px}
+.cbox{border:1.5px solid var(--acc);margin-top:0}
+#pub:has(#tE.on) #ebx{border-top-left-radius:0}
+#pub:has(#tC.on) #cbx{border-top-right-radius:0}
+#pub:has(#tC.on) #cbx{border-top-left-radius:28px}
+
+/* ===== full-screen fit (mobile app feel) ===== */
+html,body{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;touch-action:manipulation;overscroll-behavior-y:contain}
+.fld input,.fld select,.fld textarea,input,select,textarea{font-size:16px!important} /* กัน iOS ซูมเองตอนแตะช่องกรอก */
+@media (max-width:768px){
+ #pub{padding:0 0 calc(24px + env(safe-area-inset-bottom)) 0}
+ .top{max-width:none;margin:0 0 8px;border-radius:0;border-left:0;border-right:0;border-top:0;padding:calc(10px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) 10px calc(12px + env(safe-area-inset-left))}
+ .etabs{max-width:none;margin:0 0 8px;padding:0 10px}
+ .box,.cbox{max-width:none;width:100%;margin:0;border-radius:0;border-left:0;border-right:0;padding:16px calc(14px + env(safe-area-inset-right)) 18px calc(14px + env(safe-area-inset-left));max-height:none}
+}
+#instbar{display:none;position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:99999;background:#123562;color:#fff;border:1px solid #2a5688;border-radius:16px;padding:10px 12px;font-size:14px;align-items:center;gap:10px;box-shadow:0 6px 22px rgba(0,0,0,.45)}
+#instbar span{flex:1;line-height:1.4}
+#instbar button{padding:8px 14px}
+#instbar button.g{padding:8px 10px}
+</style>
+</head><body>
+<div id="pub">
+ <div class="top"><span style="display:flex;align-items:center;gap:10px"><img class="lg" id="โลโก้หลัก" width="44" height="44" alt="LPDC" style="border-radius:50%;object-fit:cover;background:#fff;flex-shrink:0"><b>Lamplaimat <span style="color:#e50914">Police</span> Data Center</b></span></div>
+ <div class="etabs"><button type="button" id="tE" class="on" onclick="emTab(1)">🚨 แจ้งเหตุด่วน</button><button type="button" id="tC" onclick="emTab(0)">ร้องเรียนภาคประชาชน</button></div>
+ <div class="box cbox" id="ebx">
+  <h3>แจ้งเหตุด่วน</h3>
+  <p class="sub">ใช้เมื่อเหตุกำลังเกิดขึ้นตอนนี้ ระบบส่งตำแหน่ง GPS ของคุณให้เจ้าหน้าที่อัตโนมัติ</p>
+  <div id="egps" class="egps">กำลังหาตำแหน่ง... (กรุณากดอนุญาตการใช้ตำแหน่ง)</div>
+  <div id="emap"></div>
+  <div class="emap-legend">
+   <span><i class="emap-dot" style="background:rgba(22,163,74,.25);border:2px solid #16a34a"></i>เขต สภ.ลำปลายมาศ</span>
+   <span><i class="emap-dot" style="background:rgba(234,88,12,.22);border:2px solid #ea580c"></i>เขต สภ.ทะเมนชัย</span>
+   <span><i class="emap-dot" style="background:#dc2626;border-radius:50%"></i>จุดแจ้งเหตุของคุณ</span>
+   <span><i class="emap-dot" style="background:rgba(148,163,184,.2);border:2px dashed #94a3b8"></i>ตำบลข้างเคียงนอกอำเภอ</span>
+   <span style="flex-basis:100%">หมายเหตุ : รอยต่อแนวเขตอาจคลาดเคลื่อน</span>
+  </div>
+  <div id="etypes" class="etypes"></div>
+  <div class="fld"><label for="e_detail">รายละเอียดสั้น ๆ (ไม่ใส่ก็ได้)</label><textarea id="e_detail" rows="2" maxlength="300"></textarea></div>
+  <div class="fld"><label for="e_phone">เบอร์โทรของคุณ (เจ้าหน้าที่จะโทรกลับ)</label><input id="e_phone" type="tel" inputmode="tel" maxlength="14" placeholder="0812345678"></div>
+  <input class="hp" id="eweb" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div id="eerr" role="alert" style="color:#dc2626;margin:4px 0"></div>
+  <button type="button" id="esend" disabled><span class="eic">🚨</span> ส่งแจ้งเหตุ</button>
+  <p class="sub" id="enote" style="margin-top:10px"></p>
+ </div>
+ <div class="box cbox" id="cbx" style="display:none">
+  <form id="cf" novalidate>
+   <h3>ร้องเรียนภาคประชาชน</h3>
+   <p class="sub">กรอกเท่าที่ทราบ ต้องเลือกหรือเล่าพฤติการณ์อย่างน้อย 1 อย่าง</p>
+   <div class="fld"><label for="c_target_title">คำนำหน้า (ผู้ที่ถูกร้องเรียน)</label><select id="c_target_title"><option value="">-</option><option>นาย</option><option>นาง</option><option>นางสาว</option></select></div>
+   <div class="fld"><label for="c_target_name">ชื่อ-สกุล (ผู้ที่ถูกร้องเรียน)</label><input id="c_target_name" maxlength="200"></div>
+   <div class="fld"><label for="c_target_nickname">ชื่อเล่น / นามแฝง</label><input id="c_target_nickname" maxlength="100"></div>
+   <fieldset class="fld"><legend>พฤติการณ์</legend><div id="ctypes"></div></fieldset>
+   <div class="fld"><label for="c_behavior_detail">รายละเอียดเพิ่มเติม</label><textarea id="c_behavior_detail" rows="4" maxlength="1000" placeholder="เกิดอะไรขึ้น ช่วงเวลาใด"></textarea></div>
+   <div class="fld"><label for="c_address">ที่อยู่ / จุดสังเกต</label><textarea id="c_address" rows="2" maxlength="500" placeholder="พิมพ์ตามที่ทราบ เช่น บ้านสีฟ้าข้างวัด ซอยหลังตลาด"></textarea></div>
+   <div class="fld"><label for="c_lat_lng">พิกัด GPS</label><input id="c_lat_lng" placeholder="14.9891, 103.1132">
+    <div class="row"><button type="button" class="g" id="cgps">📍 ใช้ตำแหน่งที่ยืนอยู่</button><button type="button" class="g" id="cpick">🗺 เลือกจากแผนที่</button></div>
+    <div id="cmap"></div></div>
+   <div class="fld"><label for="c_informant_title">คำนำหน้าผู้แจ้ง (ไม่ใส่ก็ได้)</label><select id="c_informant_title"><option value="">-</option><option>นาย</option><option>นาง</option><option>นางสาว</option></select></div>
+   <div class="fld"><label for="c_informant_first_name">ชื่อผู้แจ้ง (ไม่ใส่ก็ได้)</label><input id="c_informant_first_name" maxlength="200"></div>
+   <div class="fld"><label for="c_informant_phone">เบอร์โทรผู้แจ้ง (ไม่ใส่ก็ได้)</label><input id="c_informant_phone" type="tel" maxlength="30"></div>
+   <input class="hp" id="cweb" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <div id="cerr" role="alert"></div>
+   <button type="submit" class="ok" id="csv">ส่งเรื่องร้องเรียน</button>
+  </form>
+  <div id="cdone">
+   <h3>ส่งเรื่องร้องเรียนแล้ว</h3>
+   <p class="sub">เลขที่เรื่องของคุณ (กรุณาจดเก็บไว้)</p>
+   <div id="cnum"></div>
+   <button type="button" id="cagain">แจ้งเรื่องใหม่</button>
+  </div>
+ </div>
+</div>
+<div id="emv"><div id="emh"></div><div id="emm"></div><div id="emb"></div></div>
+<script>
+/* ===== ตั้งค่าตรงนี้: ลิงก์ /exec ของ "ไฟล์ A" (กล่องรับเรื่องสาธารณะ) ไม่ใช่ไฟล์ B ===== */
+const API_URL='https://script.google.com/macros/s/AKfycbxVHmJ6c5kkUOqM10Q4FWRRv0JDKuwf7_TM0xVh6Lw9GPQPc-LDUEjIp9hzrLqALO2cBw/exec';
+/* ============================================================================== */
+function ตั้งค่าโลโก้(){
+  const favEl=document.getElementById('fav');
+  if(!favEl)return;
+  const LOGO=favEl.getAttribute('href')||favEl.href;
+  document.querySelectorAll('img.lg').forEach(e=>{e.src=LOGO;});
+  if(!document.querySelector('link[rel="apple-touch-icon"]')){
+    const a=document.createElement('link');a.rel='apple-touch-icon';a.href=LOGO;document.head.appendChild(a);
+  }
+}
+ตั้งค่าโลโก้();
+document.addEventListener('DOMContentLoaded',ตั้งค่าโลโก้);
+
+/* แผนที่ (Leaflet) โหลดเมื่อต้องใช้เท่านั้น: ผู้แจ้งเหตุที่สัญญาณอ่อนจะได้ฟอร์มเร็วขึ้น */
+let _lp=null;
+function needL(){if(window.L)return Promise.resolve();if(_lp)return _lp;
+ _lp=new Promise((ok,no)=>{const c=document.createElement('link');c.rel='stylesheet';c.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css';document.head.appendChild(c);
+  const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js';s.onload=ok;s.onerror=()=>{_lp=null;no(new Error('load'))};document.head.appendChild(s)});return _lp}
+</script>
+
+<script>
+/* ===== ข้อมูล GeoJSON ตำบล อ.ลำปลายมาศ และการตรวจสอบเขตรับผิดชอบ ===== */
+const ข้อมูลตำบล_GEOJSON = {
+  "type": "FeatureCollection",
+  "name": "subdistricts_lam_plai_mat",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311001", "tam_th": "ลำปลายมาศ", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.84073672875849,15.032780003626401],[102.85322568174047,15.027109154974388],[102.85194029578096,15.004959220832303],[102.84255174569242,15.002079412974584],[102.83165625898121,15.009495712050205],[102.81678418993458,15.00880181780665],[102.80811335848432,15.013937436821982],[102.81166687418047,15.020107678739599],[102.81568351797065,15.02137350792645],[102.81761218253715,15.033162226267402],[102.83433282673317,15.03166670474711],[102.84138956189636,15.03863989493461],[102.84073672875849,15.032780003626401]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311002", "tam_th": "หนองคู", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.85606350000737,15.062710172247874],[102.8581560594539,15.045209804231373],[102.86826289723025,15.045168489429392],[102.87390516153124,15.04114482427543],[102.87661480950351,15.030631610326957],[102.88043242372414,15.016066128403004],[102.87303258799942,15.01079084660553],[102.87409244839459,14.995046385755197],[102.86341263372906,14.995966797031933],[102.85859821608305,14.988954993323492],[102.85508297174005,14.99332664066681],[102.83972526027445,14.996125355779965],[102.82143757918922,14.986010884488884],[102.81554579627105,14.97777173150974],[102.80081937422472,14.971410206987054],[102.79136054671685,14.978867118203643],[102.79202932499877,14.983169461211741],[102.78435863938326,14.983246335304168],[102.7866505253783,14.993564464215627],[102.77965172484119,14.996072228617649],[102.77733080966742,15.003469963027628],[102.786449770286,15.008776724029937],[102.79542518857349,15.01027391679885],[102.80425607186588,15.027084423101126],[102.81166687418047,15.020107678739599],[102.80811335848432,15.013937436821982],[102.81678418993458,15.00880181780665],[102.83165625898121,15.009495712050205],[102.84255174569242,15.002079412974584],[102.85194029578096,15.004959220832303],[102.85322568174047,15.027109154974388],[102.84073672875849,15.032780003626401],[102.84138956189636,15.03863989493461],[102.8390768824913,15.068827852123231],[102.84689379532163,15.069022316692802],[102.85606350000737,15.062710172247874]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311003", "tam_th": "แสลงพัน", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.9344060024343,14.935726872051802],[102.92216539892486,14.958791181601669],[102.92128943456072,14.968792262425637],[102.9307955039698,14.999661002533163],[102.92354868386346,15.030227886579683],[102.9755612224676,15.029769521953364],[103.00651516007655,15.022801630834213],[102.98673728277215,14.993498304262467],[102.97771024983392,14.959236304481394],[102.96840665819205,14.954105697140678],[102.9344060024343,14.935726872051802]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311004", "tam_th": "ทะเมนชัย", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.99327081447899,15.088736136753557],[102.99212699710462,15.073026287939719],[102.99513535954317,15.071750729689457],[102.99066745810816,15.046674702469618],[103.00651516007655,15.022801630834213],[102.9755612224676,15.029769521953364],[102.92354868386346,15.030227886579683],[102.87661480950351,15.030631610326957],[102.87390516153124,15.04114482427543],[102.86826289723025,15.045168489429392],[102.90701942591805,15.062129314795978],[102.91744543688627,15.060962411672215],[102.93990478107833,15.078719702039622],[102.95671839082908,15.06917500534653],[102.95749985152308,15.081259310294264],[102.98062674423304,15.079172166053029],[102.97697344244338,15.08970783872347],[102.98286403410043,15.08866700537339],[102.98823671670496,15.093398053013225],[102.99327081447899,15.088736136753557]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311005", "tam_th": "ตลาดโพธิ์", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.93990478107833,15.078719702039622],[102.91744543688627,15.060962411672215],[102.90701942591805,15.062129314795978],[102.86826289723025,15.045168489429392],[102.8581560594539,15.045209804231373],[102.85606350000737,15.062710172247874],[102.84689379532163,15.069022316692802],[102.87756127135262,15.087735645323766],[102.88177021691631,15.10150383032012],[102.87970920287339,15.110292802296039],[102.89137687964332,15.112315181621712],[102.8986182300551,15.107568298251811],[102.9024136068062,15.11782276682958],[102.93990478107833,15.078719702039622]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311006", "tam_th": "หนองกระทิง", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.75774084460585,15.006753388927317],[102.7859503199113,15.013887019045443],[102.786449770286,15.008776724029937],[102.77733080966742,15.003469963027628],[102.77965172484119,14.996072228617649],[102.7866505253783,14.993564464215627],[102.78435863938326,14.983246335304168],[102.79202932499877,14.983169461211741],[102.79136054671685,14.978867118203643],[102.80081937422472,14.971410206987054],[102.81554579627105,14.97777173150974],[102.81897176324503,14.978526446066775],[102.82184707584115,14.96947363914024],[102.81506503663799,14.949251003652716],[102.78815306672499,14.951476082574624],[102.77984471221987,14.957141192710807],[102.77603862952685,14.948143982125695],[102.74773170468163,14.938440184175825],[102.73563302588461,14.924262377044823],[102.72800256076503,14.922036087452415],[102.73029019818205,14.890915757958705],[102.72145709630203,14.888258462199294],[102.7086807832438,14.898127918639263],[102.69775523685001,14.915723884843782],[102.69669507606976,14.934177767357323],[102.7092665528173,14.958921779239816],[102.70700388193903,14.969815395332684],[102.71028515472625,14.978981904294319],[102.73188065204805,14.994691631425425],[102.75214117898393,15.002739788180307],[102.75163133723201,15.01328302181958],[102.75576302426177,15.018418431098143],[102.75774084460585,15.006753388927317]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311007", "tam_th": "โคกกลาง", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.85508297174005,14.99332664066681],[102.85859821608305,14.988954993323492],[102.86341263372906,14.995966797031933],[102.87409244839459,14.995046385755197],[102.89400574009167,14.979207013554793],[102.90204486568507,14.983125230881537],[102.90274971861136,14.99245870931473],[102.90783876201485,14.990345706880802],[102.9035308577304,14.966922665872668],[102.89482718187121,14.96650878363212],[102.89109221420676,14.960004894457951],[102.89322074478636,14.951700017886953],[102.88911652228916,14.941357339270569],[102.92535034573194,14.932236416908802],[102.91974402211757,14.92398319788124],[102.9210987425128,14.905501459125006],[102.8897752670251,14.905499440182576],[102.8566996749003,14.924695225455272],[102.84875820218073,14.91681513394105],[102.80688294070161,14.909285466431221],[102.80900947514542,14.936245010193902],[102.82343701698768,14.946604500479555],[102.82190294095558,14.951266156788714],[102.81506503663799,14.949251003652716],[102.82184707584115,14.96947363914024],[102.81897176324503,14.978526446066775],[102.81554579627105,14.97777173150974],[102.82143757918922,14.986010884488884],[102.83972526027445,14.996125355779965],[102.85508297174005,14.99332664066681]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311008", "tam_th": "โคกสะอาด", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.91778049315019,15.188196006956606],[102.91780226513733,15.181986837475065],[102.92287137965396,15.18533953136547],[102.93760313297051,15.182779071894569],[102.944991662402,15.18753642451991],[102.94579260978266,15.158215015072345],[102.93541757115874,15.15097879823676],[102.92214076537074,15.138126158993076],[102.91244192831459,15.134706914885465],[102.9024136068062,15.11782276682958],[102.8986182300551,15.107568298251811],[102.89137687964332,15.112315181621712],[102.87970920287339,15.110292802296039],[102.86927301398272,15.126504962770744],[102.87020559036516,15.137598825609844],[102.86401602774008,15.146804929250726],[102.87315664300043,15.161504753178422],[102.86875871247773,15.16337821893943],[102.87038721350001,15.167891169406602],[102.89704632704024,15.190540227900913],[102.91778049315019,15.188196006956606]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311009", "tam_th": "เมืองแฝก", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.98596059489057,15.198224665749635],[102.9976859190079,15.19852386539738],[103.00564995480818,15.201483327189516],[103.02091367304357,15.196114489260012],[103.00605483694537,15.179550570761913],[102.98288645476897,15.112314884876717],[102.98823671670496,15.093398053013225],[102.98286403410043,15.08866700537339],[102.97697344244338,15.08970783872347],[102.98062674423304,15.079172166053029],[102.95749985152308,15.081259310294264],[102.96776593234502,15.08544409695502],[102.97028680830127,15.108234201277654],[102.96252255054378,15.118615415722248],[102.94736299398,15.122161765095415],[102.93541757115874,15.15097879823676],[102.94579260978266,15.158215015072345],[102.944991662402,15.18753642451991],[102.96621626467082,15.192513289532394],[102.97423648486487,15.206353835214644],[102.98596059489057,15.198224665749635]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311010", "tam_th": "บ้านยาง", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.8897752670251,14.905499440182576],[102.9210987425128,14.905501459125006],[102.91507728343113,14.876791059735432],[102.91756133456367,14.856698585559027],[102.91377345311099,14.835102530949307],[102.91904009734195,14.820133967671815],[102.90368018550777,14.827959973971113],[102.87571035381248,14.824129269310259],[102.87601745672336,14.832577801797688],[102.87111113021137,14.84003598325842],[102.8684423965138,14.852272656684551],[102.86267485526129,14.859818645710474],[102.85830596269737,14.857313725056034],[102.85438442088048,14.865560572771374],[102.85723052221283,14.870365080662696],[102.84513394673048,14.88340209487616],[102.85451815451214,14.885504743504784],[102.85330311512784,14.893513236999725],[102.85677214806347,14.896178769185198],[102.84954026674767,14.900408485961156],[102.8536856601129,14.906136291518802],[102.84875820218073,14.91681513394105],[102.8566996749003,14.924695225455272],[102.8897752670251,14.905499440182576]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311011", "tam_th": "ผไทรินทร์", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.81506503663799,14.949251003652716],[102.82190294095558,14.951266156788714],[102.82343701698768,14.946604500479555],[102.80900947514542,14.936245010193902],[102.80688294070161,14.909285466431221],[102.80854271727577,14.880731020015125],[102.8039143550412,14.879770165497863],[102.80703384007171,14.868517402156717],[102.77423626630718,14.850112194845464],[102.77315188885355,14.854046545523305],[102.79132017124473,14.874361448466358],[102.79243875815534,14.884961998938142],[102.78465938128957,14.894945025558917],[102.79264443483252,14.906134647414527],[102.78403832705105,14.908115849004329],[102.77497493287287,14.902719124929156],[102.77010549799239,14.907622880179325],[102.73029019818205,14.890915757958705],[102.72800256076503,14.922036087452415],[102.73563302588461,14.924262377044823],[102.74773170468163,14.938440184175825],[102.77603862952685,14.948143982125695],[102.77984471221987,14.957141192710807],[102.78815306672499,14.951476082574624],[102.81506503663799,14.949251003652716]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311012", "tam_th": "โคกล่าม", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.86658919568252,15.164291861471987],[102.87038721350001,15.167891169406602],[102.86875871247773,15.16337821893943],[102.87315664300043,15.161504753178422],[102.86401602774008,15.146804929250726],[102.87020559036516,15.137598825609844],[102.86927301398272,15.126504962770744],[102.87970920287339,15.110292802296039],[102.88177021691631,15.10150383032012],[102.87756127135262,15.087735645323766],[102.84689379532163,15.069022316692802],[102.8390768824913,15.068827852123231],[102.82697994121713,15.080368545296306],[102.79750382488601,15.087288934529727],[102.78412013076513,15.096132269076033],[102.7861710940303,15.10444289472755],[102.8082377274561,15.127033232410431],[102.81808791798262,15.144093076167612],[102.83371500788363,15.14761780371427],[102.84732122079262,15.168364341067084],[102.86658919568252,15.164291861471987]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311013", "tam_th": "หินโคน", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.82697994121713,15.080368545296306],[102.8390768824913,15.068827852123231],[102.84138956189636,15.03863989493461],[102.83433282673317,15.03166670474711],[102.81761218253715,15.033162226267402],[102.81568351797065,15.02137350792645],[102.81166687418047,15.020107678739599],[102.80425607186588,15.027084423101126],[102.79542518857349,15.01027391679885],[102.786449770286,15.008776724029937],[102.7859503199113,15.013887019045443],[102.75774084460585,15.006753388927317],[102.75576302426177,15.018418431098143],[102.76566458557235,15.027720950249225],[102.78827910247853,15.032361006515732],[102.78304532826944,15.03984239126161],[102.79659256561472,15.039446910181118],[102.79935254506461,15.04922099189022],[102.78976784279398,15.05635129472413],[102.78678878330676,15.052783576516369],[102.78800504430492,15.060050151686497],[102.7815022039839,15.066165406299097],[102.78565578893395,15.068526882128014],[102.77487035297119,15.06565109424544],[102.77127337024146,15.075523650676764],[102.76492203011645,15.071477088100206],[102.76240961639596,15.079084540528857],[102.78412013076513,15.096132269076033],[102.79750382488601,15.087288934529727],[102.82697994121713,15.080368545296306]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311014", "tam_th": "หนองบัวโคก", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.9307955039698,14.999661002533163],[102.92128943456072,14.968792262425637],[102.92216539892486,14.958791181601669],[102.9344060024343,14.935726872051802],[102.92535034573194,14.932236416908802],[102.88911652228916,14.941357339270569],[102.89322074478636,14.951700017886953],[102.89109221420676,14.960004894457951],[102.89482718187121,14.96650878363212],[102.9035308577304,14.966922665872668],[102.90783876201485,14.990345706880802],[102.90274971861136,14.99245870931473],[102.90204486568507,14.983125230881537],[102.89400574009167,14.979207013554793],[102.87409244839459,14.995046385755197],[102.87303258799942,15.01079084660553],[102.88043242372414,15.016066128403004],[102.87661480950351,15.030631610326957],[102.92354868386346,15.030227886579683],[102.9307955039698,14.999661002533163]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311015", "tam_th": "บุโพธิ์", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.94736299398,15.122161765095415],[102.96252255054378,15.118615415722248],[102.97028680830127,15.108234201277654],[102.96776593234502,15.08544409695502],[102.95749985152308,15.081259310294264],[102.95671839082908,15.06917500534653],[102.93990478107833,15.078719702039622],[102.9024136068062,15.11782276682958],[102.91244192831459,15.134706914885465],[102.92214076537074,15.138126158993076],[102.93541757115874,15.15097879823676],[102.94736299398,15.122161765095415]]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "tam_code": "311016", "tam_th": "หนองโดน", "amp_th": "ลำปลายมาศ", "pro_th": "บุรีรัมย์" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[[102.8536856601129,14.906136291518802],[102.84954026674767,14.900408485961156],[102.85677214806347,14.896178769185198],[102.85330311512784,14.893513236999725],[102.85451815451214,14.885504743504784],[102.84513394673048,14.88340209487616],[102.85723052221283,14.870365080662696],[102.85438442088048,14.865560572771374],[102.8423141082898,14.857268562002911],[102.83350749461623,14.862613538549889],[102.8091771333531,14.859339451394264],[102.79190388403516,14.8461741341647],[102.78967747790634,14.832683773065726],[102.77423626630718,14.850112194845464],[102.80703384007171,14.868517402156717],[102.8039143550412,14.879770165497863],[102.80854271727577,14.880731020015125],[102.80688294070161,14.909285466431221],[102.84875820218073,14.91681513394105],[102.8536856601129,14.906136291518802]]]]
+      }
+    }
+  ]
+};
+
+/* ตั้งค่าเบอร์โทร สภ.ทะเมนชัย (แก้ตรง 044- ได้ตามจริง) */
+/* ตำบลนอกอำเภอที่มีแนวเขตติดกับอำเภอลำปลายมาศ (ตัดทอนจากไฟล์ subdistricts.geojson) */
+const ข้อมูลตำบลข้างเคียง_GEOJSON = {"type":"FeatureCollection","features":[{"type":"Feature","properties":{"tam_th":"ห้วยแถลง","amp_th":"ห้วยแถลง","pro_th":"นครราชสีมา"},"geometry":{"type":"Polygon","coordinates":[[[102.67677,14.99872],[102.67108,14.98964],[102.67875,14.97398],[102.69006,14.97003],[102.6953,14.95612],[102.70927,14.95892],[102.6967,14.93418],[102.62284,14.93519],[102.62072,14.94741],[102.6037,14.96351],[102.59429,15.0009],[102.67677,14.99872]]]}},{"type":"Feature","properties":{"tam_th":"กงรถ","amp_th":"ห้วยแถลง","pro_th":"นครราชสีมา"},"geometry":{"type":"Polygon","coordinates":[[[102.76241,15.07908],[102.76492,15.07148],[102.77127,15.07552],[102.77487,15.06565],[102.78566,15.06853],[102.7815,15.06617],[102.78801,15.06005],[102.78679,15.05278],[102.78977,15.05635],[102.79935,15.04922],[102.79659,15.03945],[102.78305,15.03984],[102.78828,15.03236],[102.76566,15.02772],[102.75576,15.01842],[102.75163,15.01328],[102.75214,15.00274],[102.73188,14.99469],[102.73589,15.00051],[102.73016,15.00574],[102.73927,15.01964],[102.73749,15.03325],[102.72915,15.03208],[102.7207,15.04047],[102.70669,15.05142],[102.71892,15.07134],[102.72992,15.07519],[102.73657,15.0692],[102.74214,15.07863],[102.75526,15.08234],[102.76121,15.08497],[102.76241,15.07908]]]}},{"type":"Feature","properties":{"tam_th":"ห้วยแคน","amp_th":"ห้วยแถลง","pro_th":"นครราชสีมา"},"geometry":{"type":"Polygon","coordinates":[[[102.73188,14.99469],[102.71029,14.97898],[102.707,14.96982],[102.70927,14.95892],[102.6953,14.95612],[102.69006,14.97003],[102.67875,14.97398],[102.67108,14.98964],[102.67677,14.99872],[102.73589,15.00051],[102.73188,14.99469]]]}},{"type":"Feature","properties":{"tam_th":"ตลาดไทร","amp_th":"ชุมพวง","pro_th":"นครราชสีมา"},"geometry":{"type":"Polygon","coordinates":[[[102.80555,15.21967],[102.82316,15.20278],[102.83775,15.2055],[102.85887,15.21786],[102.85717,15.21251],[102.86632,15.21302],[102.86688,15.20876],[102.85768,15.20403],[102.85934,15.19685],[102.8511,15.1933],[102.8539,15.18842],[102.86607,15.19308],[102.86947,15.19079],[102.87039,15.16789],[102.86659,15.16429],[102.84732,15.16836],[102.83372,15.14762],[102.81809,15.14409],[102.80824,15.12703],[102.78617,15.10444],[102.78412,15.09613],[102.76241,15.07908],[102.76121,15.08497],[102.75526,15.08234],[102.73978,15.09992],[102.75203,15.11224],[102.75721,15.12431],[102.77274,15.13294],[102.78915,15.16488],[102.79447,15.18732],[102.78599,15.19845],[102.77147,15.20338],[102.77361,15.21856],[102.7791,15.22324],[102.80555,15.21967]]]}},{"type":"Feature","properties":{"tam_th":"บ้านยาง","amp_th":"ลำทะเมนชัย","pro_th":"นครราชสีมา"},"geometry":{"type":"Polygon","coordinates":[[[102.95716,15.25034],[102.96004,15.21789],[102.97424,15.20635],[102.96622,15.19251],[102.94499,15.18754],[102.9376,15.18278],[102.92287,15.18534],[102.9178,15.18199],[102.91778,15.1882],[102.89705,15.19054],[102.87039,15.16789],[102.86947,15.19079],[102.86607,15.19308],[102.8539,15.18842],[102.8511,15.1933],[102.85934,15.19685],[102.85768,15.20403],[102.86688,15.20876],[102.86632,15.21302],[102.85717,15.21251],[102.85887,15.21786],[102.87522,15.22396],[102.91238,15.2301],[102.90924,15.23779],[102.91332,15.26387],[102.90774,15.2976],[102.92337,15.31545],[102.95244,15.31326],[102.96768,15.29125],[102.95504,15.27167],[102.96265,15.26188],[102.95716,15.25034]]]}},{"type":"Feature","properties":{"tam_th":"บ้านบัว","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.08416,14.95842],[103.0758,14.95258],[103.06473,14.92993],[103.06031,14.90044],[103.04956,14.90256],[103.05264,14.88881],[103.04247,14.89634],[103.03247,14.88981],[103.02026,14.88833],[103.00723,14.89814],[103.01336,14.90546],[103.02498,14.90838],[103.02661,14.91813],[103.02248,14.92738],[103.02902,14.93385],[103.00943,14.93634],[102.98253,14.93096],[102.98189,14.94585],[102.97228,14.94146],[102.96841,14.95411],[102.97771,14.95924],[102.99937,14.96535],[103.02944,14.95583],[103.04576,14.95777],[103.05163,14.95353],[103.05665,14.95579],[103.05836,14.9667],[103.07011,14.97404],[103.08416,14.95842]]]}},{"type":"Feature","properties":{"tam_th":"สะแกโพรง","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.02661,14.91813],[103.02498,14.90838],[103.01336,14.90546],[103.00723,14.89814],[103.02026,14.88833],[103.01271,14.86646],[103.01996,14.85612],[103.01854,14.8435],[102.98571,14.83842],[102.91377,14.8351],[102.91756,14.8567],[102.91508,14.87679],[102.93745,14.86707],[102.95993,14.87235],[102.96289,14.88819],[102.98613,14.92031],[102.97907,14.92547],[102.98253,14.93096],[103.00943,14.93634],[103.02902,14.93385],[103.02248,14.92738],[103.02661,14.91813]]]}},{"type":"Feature","properties":{"tam_th":"พระครู","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.03997,15.11641],[103.04926,15.11809],[103.04556,15.10265],[103.05412,15.09178],[103.05129,15.08242],[103.05468,15.07163],[103.04987,15.06885],[103.02268,15.07515],[102.99514,15.07175],[102.99213,15.07303],[102.99327,15.08874],[102.98824,15.0934],[102.98289,15.11231],[102.99872,15.11809],[103.00814,15.12923],[103.03997,15.11641]]]}},{"type":"Feature","properties":{"tam_th":"หนองตาด","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.04987,15.06885],[103.05627,15.05854],[103.05267,15.04583],[103.06196,15.0352],[103.05005,15.01501],[103.05536,14.98972],[103.03274,14.99214],[103.01107,14.98535],[102.98674,14.9935],[103.00652,15.0228],[102.99067,15.04667],[102.99514,15.07175],[103.02268,15.07515],[103.04987,15.06885]]]}},{"type":"Feature","properties":{"tam_th":"ลุมปุ๊ก","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.97228,14.94146],[102.98189,14.94585],[102.98253,14.93096],[102.97907,14.92547],[102.98613,14.92031],[102.96289,14.88819],[102.95993,14.87235],[102.93745,14.86707],[102.91508,14.87679],[102.9211,14.9055],[102.91974,14.92398],[102.92535,14.93224],[102.93441,14.93573],[102.96841,14.95411],[102.97228,14.94146]]]}},{"type":"Feature","properties":{"tam_th":"สองห้อง","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.98571,14.83842],[102.98611,14.80252],[102.97121,14.79494],[102.96287,14.75472],[102.96195,14.75327],[102.94678,14.76094],[102.94691,14.78405],[102.93327,14.7945],[102.91986,14.80731],[102.91904,14.82013],[102.91377,14.8351],[102.98571,14.83842]]]}},{"type":"Feature","properties":{"tam_th":"กระสัง","amp_th":"เมืองบุรีรัมย์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.01107,14.98535],[103.03274,14.99214],[103.05536,14.98972],[103.06666,14.98652],[103.07011,14.97404],[103.05836,14.9667],[103.05665,14.95579],[103.05163,14.95353],[103.04576,14.95777],[103.02944,14.95583],[102.99937,14.96535],[102.97771,14.95924],[102.98674,14.9935],[103.01107,14.98535]]]}},{"type":"Feature","properties":{"tam_th":"คูเมือง","amp_th":"คูเมือง","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.02879,15.27197],[103.02904,15.24809],[103.04354,15.21132],[103.01604,15.21376],[102.99769,15.19852],[102.98596,15.19822],[102.97424,15.20635],[102.96004,15.21789],[102.95716,15.25034],[102.96265,15.26188],[102.95504,15.27167],[102.96768,15.29125],[102.98884,15.27868],[103.02879,15.27197]]]}},{"type":"Feature","properties":{"tam_th":"พรสำราญ","amp_th":"คูเมือง","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[103.04354,15.21132],[103.06182,15.2029],[103.07037,15.19274],[103.05513,15.16208],[103.04136,15.15],[103.05852,15.12906],[103.04926,15.11809],[103.03997,15.11641],[103.00814,15.12923],[102.99872,15.11809],[102.98289,15.11231],[103.00605,15.17955],[103.02091,15.19611],[103.00565,15.20148],[102.99769,15.19852],[103.01604,15.21376],[103.04354,15.21132]]]}},{"type":"Feature","properties":{"tam_th":"ไทยสามัคคี","amp_th":"หนองหงส์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.72146,14.88826],[102.73029,14.89092],[102.77011,14.90762],[102.77497,14.90272],[102.78404,14.90812],[102.79264,14.90613],[102.78466,14.89495],[102.79244,14.88496],[102.79132,14.87436],[102.77315,14.85405],[102.76555,14.86543],[102.73621,14.87365],[102.72551,14.86844],[102.70879,14.85044],[102.69273,14.85522],[102.6919,14.87273],[102.68177,14.87987],[102.69546,14.88941],[102.67486,14.90956],[102.67299,14.92129],[102.67374,14.9345],[102.6967,14.93418],[102.69776,14.91572],[102.70868,14.89813],[102.72146,14.88826]]]}},{"type":"Feature","properties":{"tam_th":"เมืองฝ้าย","amp_th":"หนองหงส์","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.76555,14.86543],[102.77315,14.85405],[102.77424,14.85011],[102.78968,14.83268],[102.77931,14.82722],[102.7733,14.82979],[102.7735,14.82372],[102.76073,14.82229],[102.76011,14.81269],[102.72353,14.81578],[102.71792,14.81827],[102.69776,14.80166],[102.69272,14.82367],[102.7092,14.84162],[102.70879,14.85044],[102.72551,14.86844],[102.73621,14.87365],[102.76555,14.86543]]]}},{"type":"Feature","properties":{"tam_th":"ชำนิ","amp_th":"ชำนิ","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.87602,14.83258],[102.87378,14.82578],[102.86232,14.82231],[102.85734,14.81178],[102.8417,14.80197],[102.84029,14.79266],[102.82847,14.78821],[102.82482,14.77218],[102.82818,14.76936],[102.82816,14.75476],[102.82355,14.75439],[102.79039,14.77296],[102.79427,14.78332],[102.79025,14.78622],[102.80828,14.80023],[102.80683,14.80635],[102.8117,14.80694],[102.81495,14.81595],[102.82769,14.8179],[102.83682,14.81236],[102.84335,14.82193],[102.86388,14.83564],[102.86644,14.83331],[102.87111,14.84004],[102.87602,14.83258]]]}},{"type":"Feature","properties":{"tam_th":"เมืองยาง","amp_th":"ชำนิ","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.87602,14.83258],[102.87571,14.82413],[102.90368,14.82796],[102.91904,14.82013],[102.91986,14.80731],[102.93327,14.7945],[102.92285,14.7599],[102.91547,14.75758],[102.9011,14.76386],[102.90262,14.77289],[102.88948,14.77886],[102.86538,14.77319],[102.82818,14.76936],[102.82482,14.77218],[102.82847,14.78821],[102.84029,14.79266],[102.8417,14.80197],[102.85734,14.81178],[102.86232,14.82231],[102.87378,14.82578],[102.87602,14.83258]]]}},{"type":"Feature","properties":{"tam_th":"ช่อผกา","amp_th":"ชำนิ","pro_th":"บุรีรัมย์"},"geometry":{"type":"Polygon","coordinates":[[[102.85438,14.86556],[102.85831,14.85731],[102.86267,14.85982],[102.86844,14.85227],[102.87111,14.84004],[102.86644,14.83331],[102.86388,14.83564],[102.84335,14.82193],[102.83682,14.81236],[102.82769,14.8179],[102.81495,14.81595],[102.8117,14.80694],[102.80683,14.80635],[102.80828,14.80023],[102.79025,14.78622],[102.78139,14.79205],[102.77193,14.78908],[102.7677,14.79231],[102.76011,14.81269],[102.76073,14.82229],[102.7735,14.82372],[102.7733,14.82979],[102.77931,14.82722],[102.78968,14.83268],[102.7919,14.84617],[102.80918,14.85934],[102.83351,14.86261],[102.84231,14.85727],[102.85438,14.86556]]]}}]};
+
+/* ===== ตั้งค่าสถานีตำรวจข้างเคียงและเบอร์โทร: แก้เบอร์ตรงนี้ (เช่น '044-123456') =====
+   ถ้าเบอร์ยังเป็น '044-' ระบบจะไม่แสดงเบอร์และปุ่มโทรของสถานีนั้น */
+const ข้อมูลสถานี = {
+  lpm: { ชื่อ: 'สภ.ลำปลายมาศ',    จังหวัด: 'บุรีรัมย์', เบอร์: '044-661211', มือถือ: '098-1039707' },
+  tmc: { ชื่อ: 'สภ.ทะเมนชัย',     จังหวัด: 'บุรีรัมย์',   เบอร์: '044-187-112', มือถือ: '' },
+  ltm: { ชื่อ: 'สภ.ลำทะเมนชัย',   จังหวัด: 'นครราชสีมา', เบอร์: '044-964-191', มือถือ: '061-069-8865' },
+  nsh: { ชื่อ: 'สภ.หนองสองห้อง',   จังหวัด: 'บุรีรัมย์',   เบอร์: '044-184-201', มือถือ: '' },
+  mbr: { ชื่อ: 'สภ.เมืองบุรีรัมย์', จังหวัด: 'บุรีรัมย์',   เบอร์: '044-612-240', มือถือ: '' },
+  chn: { ชื่อ: 'สภ.ชำนิ',          จังหวัด: 'บุรีรัมย์',   เบอร์: '044-609-091', มือถือ: '' },
+  hth: { ชื่อ: 'สภ.ห้วยแถลง',      จังหวัด: 'นครราชสีมา', เบอร์: '044-391-191', มือถือ: '' },
+  nhs: { ชื่อ: 'สภ.หนองหงส์',      จังหวัด: 'บุรีรัมย์',   เบอร์: '044-669-100', มือถือ: '' },
+  kmu: { ชื่อ: 'สภ.คูเมือง',        จังหวัด: 'บุรีรัมย์',   เบอร์: '044-699-115', มือถือ: '' }
+};
+/* ตำบลนอกอำเภอลำปลายมาศที่ทราบว่าสถานีใดรับผิดชอบ (รูปแบบ 'อำเภอ|ตำบล') */
+const สถานีตำบลข้างเคียง = {
+  'เมืองบุรีรัมย์|สะแกโพรง': 'nsh',
+  'เมืองบุรีรัมย์|สองห้อง': 'nsh',
+  'เมืองบุรีรัมย์|ลุมปุ๊ก': 'nsh',
+  'เมืองบุรีรัมย์|กระสัง': 'mbr',
+  'เมืองบุรีรัมย์|บ้านบัว': 'mbr',
+  'เมืองบุรีรัมย์|พระครู': 'mbr',
+  'เมืองบุรีรัมย์|หนองตาด': 'mbr',
+  'ห้วยแถลง|ห้วยแถลง': 'hth',
+  'ห้วยแถลง|กงรถ': 'hth',
+  'ห้วยแถลง|ห้วยแคน': 'hth',
+  'ลำทะเมนชัย|บ้านยาง': 'ltm',
+  'คูเมือง|คูเมือง': 'kmu',
+  'คูเมือง|พรสำราญ': 'kmu',
+  'หนองหงส์|ไทยสามัคคี': 'nhs',
+  'หนองหงส์|เมืองฝ้าย': 'nhs',
+  'ชำนิ|ชำนิ': 'chn',
+  'ชำนิ|เมืองยาง': 'chn',
+  'ชำนิ|ช่อผกา': 'chn'
+};
+function ตัดเบอร์(n) { const l = String(n || '').replace(/[^0-9+]/g, ''); return l.replace(/\D/g, '').length >= 9 ? l : ''; }
+function ข้อมูลสถานีจากรหัส(key) {
+  const t = key && ข้อมูลสถานี[key]; if (!t) return null;
+  const link = ตัดเบอร์(t.เบอร์), mob = ตัดเบอร์(t.มือถือ);
+  return { ชื่อ: t.ชื่อ, จังหวัด: t.จังหวัด || '', เบอร์: t.เบอร์, ลิงก์: link, ใช้ได้: !!link, มือถือ: t.มือถือ || '', มือถือลิงก์: mob };
+}
+/* บรรทัดเบอร์โทรสำหรับป้ายบนแผนที่: โทร. xxx มือถือ xxx */
+function บรรทัดเบอร์สถานี(st) {
+  if (!st) return '';
+  const a = st.ลิงก์ ? `โทร. <a href="tel:${st.ลิงก์}">${st.เบอร์}</a>` : '';
+  const b = st.มือถือลิงก์ ? `มือถือ <a href="tel:${st.มือถือลิงก์}">${st.มือถือ}</a>` : '';
+  return [a, b].filter(Boolean).join(' ');
+}
+function ข้อความสถานี(r) { return r && r.st ? r.st.ชื่อ + (r.st.ใช้ได้ ? ' โทร ' + r.st.เบอร์ : '') : ''; }
+function ปุ่มโทรสถานี(r) {
+  return r && r.st && r.st.ใช้ได้ ? ` <a class="eb" style="background:#1d4ed8;margin-top:6px" href="tel:${r.st.ลิงก์}">📞 โทร ${r.st.ชื่อ} ${r.st.เบอร์}</a>` : '';
+}
+
+/* รายชื่อตำบลในเขตรับผิดชอบของ สภ.ทะเมนชัย */
+const ตำบล_สภ_ทะเมนชัย = new Set([
+  'ตลาดโพธิ์',
+  'บุโพธิ์',
+  'เมืองแฝก',
+  'แสลงพัน',
+  'ทะเมนชัย',
+  'หนองบัวโคก'
+]);
+
+/* รายชื่อตำบลในเขตรับผิดชอบของ สภ.ลำปลายมาศ (10 ตำบล) */
+const ตำบล_สภ_ลำปลายมาศ = new Set([
+  'ลำปลายมาศ',
+  'หนองคู',
+  'โคกกลาง',
+  'บ้านยาง',
+  'หนองโดน',
+  'ผไทรินทร์',
+  'หินโคน',
+  'โคกล่าม',
+  'โคกสะอาด',
+  'หนองกระทิง'
+]);
+
+/* ฟังก์ชันวาดเส้นขอบเขตตำบลลงบนแผนที่ Leaflet */
+function วาดเส้นเขตตำบลบนแผนที่(แผนที่เป้าหมาย) {
+  if (!window.L || !แผนที่เป้าหมาย) return null;
+  L.geoJSON(ข้อมูลตำบลข้างเคียง_GEOJSON, {
+    style: { color: '#94a3b8', weight: 1.5, dashArray: '5 4', opacity: 0.9, fillColor: '#94a3b8', fillOpacity: 0.08 },
+    onEachFeature: function(feature, layer) {
+      const q = feature.properties, k = ข้อมูลสถานีจากรหัส(สถานีตำบลข้างเคียง[q.amp_th + '|' + q.tam_th]);
+      layer.bindPopup(`<b>ต.${q.tam_th}</b><br>${k ? 'เขต ' + k.ชื่อ + (k.จังหวัด ? ' (จ.' + k.จังหวัด + ')' : '') + (บรรทัดเบอร์สถานี(k) ? '<br>' + บรรทัดเบอร์สถานี(k) : '') : 'นอกเขต สภ.ลำปลายมาศ<br><small>อ.' + q.amp_th + ' จ.' + q.pro_th + '</small>'}`);
+    }
+  }).addTo(แผนที่เป้าหมาย);
+  return L.geoJSON(ข้อมูลตำบล_GEOJSON, {
+    style: function(feature) {
+      const tam = (feature.properties && feature.properties.tam_th) || '';
+      const เป็นทะเมนชัย = ตำบล_สภ_ทะเมนชัย.has(tam);
+      return {
+        color: เป็นทะเมนชัย ? '#ea580c' : '#16a34a',
+        weight: 2,
+        opacity: 0.9,
+        fillColor: เป็นทะเมนชัย ? '#ea580c' : '#16a34a',
+        fillOpacity: 0.14
+      };
+    },
+    onEachFeature: function(feature, layer) {
+      const tam = (feature.properties && feature.properties.tam_th) || '';
+      const เขต = ตำบล_สภ_ทะเมนชัย.has(tam) ? 'เขต สภ.ทะเมนชัย' : 'เขต สภ.ลำปลายมาศ';
+      const stk = ข้อมูลสถานีจากรหัส(ตำบล_สภ_ทะเมนชัย.has(tam) ? 'tmc' : 'lpm');
+      layer.bindPopup(`<b>ต.${tam}</b><br>${เขต}` + (stk && บรรทัดเบอร์สถานี(stk) ? '<br>' + บรรทัดเบอร์สถานี(stk) : ''));
+    }
+  }).addTo(แผนที่เป้าหมาย);
+}
+
+/* ตรวจจุดในรูปหลายเหลี่ยม (รับ [lng, lat] และ ring [[lng, lat], ...]) */
+function จุดอยู่ในวงรอบ(lng, lat, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const xi = ring[i][0], yi = ring[i][1];
+    const xj = ring[j][0], yj = ring[j][1];
+    const intersect = ((yi > lat) !== (yj > lat)) &&
+      (lng < (xj - xi) * (lat - yi) / ((yj - yi) || 1e-12) + xi);
+    if (intersect) inside = !inside;
+  }
+  return inside;
+}
+
+function จุดอยู่ในรูปหลายเหลี่ยม(lng, lat, polygonCoords) {
+  if (!polygonCoords || !polygonCoords.length) return false;
+  if (!จุดอยู่ในวงรอบ(lng, lat, polygonCoords[0])) return false;
+  for (let h = 1; h < polygonCoords.length; h++) {
+    if (จุดอยู่ในวงรอบ(lng, lat, polygonCoords[h])) return false;
+  }
+  return true;
+}
+
+/* คืนค่าสถานะพื้นที่จากพิกัด (lat, lng):
+   { status: 'lpm' | 'tmc' | 'out', tambon: '...' } */
+const ระยะผ่อนผัน_เมตร = 500;
+
+/* ระยะต่ำสุด (เมตร) จากจุดถึงแนวขอบของตำบลในเขต สภ.ลำปลายมาศ */
+function ระยะถึงเขตสถานี(lat, lng) {
+  const k = 111320, cx = Math.cos(lat * Math.PI / 180);
+  let best = Infinity;
+  for (const feat of (ข้อมูลตำบล_GEOJSON.features || [])) {
+    const tam = (feat.properties && feat.properties.tam_th) || '';
+    if (!ตำบล_สภ_ลำปลายมาศ.has(tam) || !feat.geometry) continue;
+    const g = feat.geometry;
+    const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    for (const poly of polys) for (const ring of poly) {
+      for (let i = 0; i < ring.length; i++) {
+        const a = ring[i], b = ring[(i + 1) % ring.length];
+        const ax = (a[0] - lng) * k * cx, ay = (a[1] - lat) * k;
+        const bx = (b[0] - lng) * k * cx, by = (b[1] - lat) * k;
+        const dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy;
+        const t = l2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2)) : 0;
+        const d = Math.hypot(ax + t * dx, ay + t * dy);
+        if (d < best) best = d;
+      }
+    }
+  }
+  return best;
+}
+
+function ค้นหาตำบลที่จุดอยู่(x, y, ชุดข้อมูล) {
+  for (const feat of (ชุดข้อมูล.features || [])) {
+    const geom = feat.geometry;
+    if (!geom) continue;
+    const hit = geom.type === 'Polygon'
+      ? จุดอยู่ในรูปหลายเหลี่ยม(x, y, geom.coordinates)
+      : geom.coordinates.some(poly => จุดอยู่ในรูปหลายเหลี่ยม(x, y, poly));
+    if (hit) return feat.properties || {};
+  }
+  return null;
+}
+
+function ตรวจเขตรับผิดชอบ(lat, lng) {
+  if (lat == null || lng == null || Number.isNaN(+lat) || Number.isNaN(+lng)) {
+    return { status: 'out', tambon: '', dist: null, place: '', st: null };
+  }
+  const y = +lat, x = +lng;
+  const own = ค้นหาตำบลที่จุดอยู่(x, y, ข้อมูลตำบล_GEOJSON);
+  const tamHit = own ? own.tam_th : '';
+  if (tamHit && ตำบล_สภ_ลำปลายมาศ.has(tamHit)) {
+    return { status: 'lpm', tambon: tamHit, dist: 0, place: `ต.${tamHit} อ.ลำปลายมาศ จ.บุรีรัมย์`, st: null };
+  }
+  /* อยู่นอกเขต: หาว่าตำบล/อำเภอ/สถานีใดรับผิดชอบ */
+  let place = '', st = null, tambon = tamHit, inTmc = false;
+  if (tamHit) {
+    place = `ต.${tamHit} อ.ลำปลายมาศ จ.บุรีรัมย์`;
+    inTmc = ตำบล_สภ_ทะเมนชัย.has(tamHit);
+    if (inTmc) st = ข้อมูลสถานีจากรหัส('tmc');
+  } else {
+    const nb = ค้นหาตำบลที่จุดอยู่(x, y, ข้อมูลตำบลข้างเคียง_GEOJSON);
+    if (nb) {
+      tambon = nb.tam_th;
+      place = `ต.${nb.tam_th} อ.${nb.amp_th} จ.${nb.pro_th}`;
+      st = ข้อมูลสถานีจากรหัส(สถานีตำบลข้างเคียง[nb.amp_th + '|' + nb.tam_th]);
+    }
+  }
+  /* ถ้าห่างแนวเขต สภ.ลำปลายมาศ ไม่เกิน 500 ม. ถือเป็นพื้นที่ติดเขต รับแจ้งและบันทึกได้ */
+  const d = ระยะถึงเขตสถานี(y, x);
+  const base = { tambon, dist: d, place, st, inTmc };
+  if (d <= ระยะผ่อนผัน_เมตร) return Object.assign({ status: 'near' }, base);
+  return Object.assign({ status: inTmc ? 'tmc' : 'out' }, base);
+}
+</script>
+
+<script>
+/* ---- ร้องเรียนภาคประชาชน ---- */
+(()=>{
+const $=s=>document.querySelector(s);
+const FIELDS=['target_title','informant_title','target_name','target_nickname','behavior_detail','address','lat_lng','informant_first_name','informant_phone'];
+const TYPES=['ยาเสพติด','อาวุธปืน','หมายจับ','จิตเวช','แข่งรถ','แก๊งวัยรุ่น','อื่น ๆ'];
+$('#ctypes').innerHTML=TYPES.map(t=>`<label><input type="checkbox" value="${t}">${t}</label>`).join('');
+const LLRE=/^-?\d{1,3}(\.\d+)?,\s*-?\d{1,3}(\.\d+)?$/;
+const fail=t=>{$('#cerr').textContent=t};
+let map,mark;
+function drawMark(a,b){if(!map)return;mark?mark.setLatLng([a,b]):mark=L.circleMarker([a,b],{radius:8,color:'#dc2626',fillOpacity:.8}).addTo(map)}
+const setLL=(a,b)=>{$('#c_lat_lng').value=a.toFixed(5)+', '+b.toFixed(5);drawMark(a,b);if(map)map.setView([a,b],17)};
+
+$('#cgps').onclick=()=>{
+ if(!navigator.geolocation)return fail('อุปกรณ์ไม่รองรับ GPS');
+ navigator.geolocation.getCurrentPosition(p=>{fail('');setLL(p.coords.latitude,p.coords.longitude)},()=>fail('ไม่ได้รับอนุญาต GPS'),{enableHighAccuracy:true,timeout:20000});
+};
+
+$('#cpick').onclick=async()=>{
+ const m=$('#cmap');
+ if(m.style.display==='block'){m.style.display='none';return}
+ try{await needL()}catch(e){return fail('โหลดแผนที่ไม่ได้ กรุณาพิมพ์พิกัดเอง')}
+ m.style.display='block';
+ if(!map){
+  map=L.map('cmap').setView([15.0235,102.830],12);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'© Esri'}).addTo(map);
+  วาดเส้นเขตตำบลบนแผนที่(map);
+  map.on('click',e=>{setLL(e.latlng.lat,e.latlng.lng)});
+ }
+ map.invalidateSize();
+ const v=$('#c_lat_lng').value.trim();if(LLRE.test(v)){const[a,b]=v.split(',').map(Number);drawMark(a,b);map.setView([a,b],15)}
+};
+
+$('#cf').onsubmit=async e=>{
+ e.preventDefault();fail('');
+ if($('#cweb').value)return; // ช่องดักบอท
+ const d={};FIELDS.forEach(k=>d[k]=$('#c_'+k).value.trim());
+ d.target_category='กลุ่มเสี่ยง';
+ d.risk_type=[...document.querySelectorAll('#ctypes input:checked')].map(x=>x.value).join(', ');
+ if(!d.risk_type&&d.behavior_detail.length<5)return fail('กรุณาเลือกพฤติการณ์ หรือเล่ารายละเอียดอย่างน้อย 5 ตัวอักษร');
+ if(d.informant_phone&&!/^[0-9\-\s,+]{0,30}$/.test(d.informant_phone))return fail('เบอร์โทรผิดรูปแบบ');
+ if(d.lat_lng&&!LLRE.test(d.lat_lng))return fail('พิกัดต้องเป็นรูปแบบ lat, lng');
+ if(!API_URL.startsWith('https://'))return fail('ยังไม่ได้ตั้งค่าลิงก์เว็บแอปในไฟล์ index.html (API_URL)');
+ $('#csv').disabled=true;$('#csv').textContent='กำลังส่ง...';
+ try{
+  const r=await fetch(API_URL,{method:'POST',body:JSON.stringify({action:'complaint',data:d})});
+  const j=await r.json();
+  if(!j.ok)throw new Error(j.error);
+  $('#cnum').textContent=j.data.complaint_id;
+  $('#cf').style.display='none';$('#cdone').style.display='block';
+ }catch(x){
+  fail(x instanceof TypeError||x instanceof SyntaxError?'ส่งไม่สำเร็จ กรุณาตรวจอินเทอร์เน็ตแล้วลองใหม่':x.message);
+ }finally{$('#csv').disabled=false;$('#csv').textContent='ส่งเรื่องร้องเรียน'}
+};
+$('#cagain').onclick=()=>{$('#cf').reset();if(mark){mark.remove();mark=null}$('#cmap').style.display='none';$('#cdone').style.display='none';$('#cf').style.display='block'};
+})();
+</script>
+<script>
+/* ---- แจ้งเหตุด่วน: ฟอร์มผู้แจ้ง + หน้าติดตามสด (ผู้แจ้ง และเจ้าหน้าที่ที่เปิดลิงก์ ?e=...) ---- */
+(()=>{
+const $=s=>document.querySelector(s),E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TYPES=['ชิงทรัพย์ / ลักทรัพย์','อุบัติเหตุ','ขอความช่วยเหลือ','ทำร้ายร่างกาย','อื่น ๆ'];
+const DUTIES=['สายตรวจตำบล','ร้อยเวร 20','ร้อยเวร 30','พลขับ 20','พลขับ 30','จยย.เขต1','จยย.เขต2','จราจร','สืบสวน'];
+const BASE=location.href.split('#')[0].split('?')[0],CALL0='<a href="tel:044661211">044-661211 ศูนย์วิทยุ</a> · <a href="tel:0981039707">098-1039707 มือถือเจ้าหน้าที่</a>';
+const pub=async(action,p)=>{if(!/^https:/.test(API_URL))throw new Error('ยังไม่ได้ตั้งค่า API_URL ในไฟล์ index.html');const r=await fetch(API_URL,{method:'POST',body:JSON.stringify(Object.assign({action},p))});const j=await r.json();if(!j.ok)throw new Error(j.error);return j.data};
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}return ''};
+const dist=(a,b)=>{const R=6371000,r=x=>x*Math.PI/180,p=r(b.lat-a.lat),q=r(b.lng-a.lng),h=Math.sin(p/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(q/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
+const tel=n=>`<a href="tel:${E(String(n).replace(/[^0-9+]/g,''))}">${E(n)}</a>`;
+/* เสียงเตือน (เบราว์เซอร์ต้องมีการแตะหน้าจอก่อน 1 ครั้ง) */
+let AC=null,sirenT=null;
+const unlock=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){}};
+['pointerdown','keydown','touchstart'].forEach(e=>addEventListener(e,unlock,{passive:true}));
+function tone(f,d){if(!AC||AC.state!=='running')return;const o=AC.createOscillator(),g=AC.createGain();o.type='square';o.frequency.value=f;g.gain.value=.25;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}
+function siren(on,ms){clearInterval(sirenT);sirenT=null;if(!on)return;let k=0;const end=ms?Date.now()+ms:0;sirenT=setInterval(()=>{if(end&&Date.now()>end)return siren(false);tone(k++%2?660:880,.3);try{navigator.vibrate&&navigator.vibrate(200)}catch(e){}},400)}
+
+/* ---- แผนที่แสดงเขตรับผิดชอบและจุดแจ้งเหตุในหน้าแจ้งเหตุด่วน ---- */
+let แผนที่แจ้งเหตุ=null,หมุดจุดแจ้งเหตุ=null,จัดมุมมองครั้งแรกแล้ว=false;
+async function เปิดแผนที่แจ้งเหตุ(){
+  const กล่องแผนที่=$('#emap');
+  if(!กล่องแผนที่)return;
+  try{await needL()}catch(e){กล่องแผนที่.style.display='none';return}
+  if(!แผนที่แจ้งเหตุ){
+    แผนที่แจ้งเหตุ=L.map('emap').setView([15.024528,102.833571],11);
+    const T=n=>L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/${n}/MapServer/tile/{z}/{y}/{x}`,{maxZoom:19,maxNativeZoom:18,attribution:'© Esri'});
+    const road=T('World_Street_Map').addTo(แผนที่แจ้งเหตุ);
+    L.control.layers({'ถนน':road,'ดาวเทียม':T('World_Imagery')}).addTo(แผนที่แจ้งเหตุ);
+    const ชั้นเขต=วาดเส้นเขตตำบลบนแผนที่(แผนที่แจ้งเหตุ);
+    L.marker([15.024528,102.833571],{
+      icon:L.divIcon({html:'<div style="font-size:20px;line-height:24px;text-align:center">🏢</div>',className:'',iconSize:[24,24],iconAnchor:[12,12]})
+    }).addTo(แผนที่แจ้งเหตุ).bindPopup('<b>สภ.ลำปลายมาศ</b>');
+    if(ชั้นเขต&&ชั้นเขต.getBounds&&ชั้นเขต.getBounds().isValid()){
+      แผนที่แจ้งเหตุ.fitBounds(ชั้นเขต.getBounds(),{padding:[16,16]});
+    }
+  }
+  แผนที่แจ้งเหตุ.invalidateSize();
+  อัปเดตหมุดบนแผนที่แจ้งเหตุ();
+}
+function อัปเดตหมุดบนแผนที่แจ้งเหตุ(){
+  if(!แผนที่แจ้งเหตุ||!fix)return;
+  const lat=fix.lat,lng=fix.lng;
+  const ผลเขต=ตรวจเขตรับผิดชอบ(lat,lng);
+  const สถานีป้าย=ผลเขต.status==='lpm'?ข้อมูลสถานีจากรหัส('lpm'):ผลเขต.st;
+  const บรรทัดติดเขต=ผลเขต.status==='near'?`<br><small>พื้นที่ติดเขต ห่างแนวเขต สภ.ลำปลายมาศ ~${Math.round(ผลเขต.dist)} ม. (รับแจ้งได้)</small>`:'';
+  const เนื้อหา=`<b>📍 จุดของคุณ</b><br>อยู่พื้นที่ ${E(ผลเขต.place||'นอกพื้นที่ที่ระบบมีข้อมูล')}`+
+    `<br>เขตรับผิดชอบ ${สถานีป้าย?E(สถานีป้าย.ชื่อ):'ไม่ทราบ (นอกเขต สภ.ลำปลายมาศ)'}`+
+    (บรรทัดเบอร์สถานี(สถานีป้าย)?`<br>${บรรทัดเบอร์สถานี(สถานีป้าย)}`:'')+บรรทัดติดเขต+
+    `<br>พิกัด ${lat.toFixed(5)}, ${lng.toFixed(5)} <small>(±${Math.round(fix.acc)} ม.)</small>`;
+  if(!หมุดจุดแจ้งเหตุ){
+    หมุดจุดแจ้งเหตุ=L.marker([lat,lng],{
+      icon:L.divIcon({html:'<div class="emdot"></div>',className:'',iconSize:[18,18],iconAnchor:[9,9]})
+    }).addTo(แผนที่แจ้งเหตุ).bindPopup(เนื้อหา);
+  }else{
+    หมุดจุดแจ้งเหตุ.setLatLng([lat,lng]).setPopupContent(เนื้อหา);
+  }
+  if(!จัดมุมมองครั้งแรกแล้ว){
+    จัดมุมมองครั้งแรกแล้ว=true;
+    แผนที่แจ้งเหตุ.setView([lat,lng],14);
+    หมุดจุดแจ้งเหตุ.openPopup();
+  }
+}
+
+/* ---- ฟอร์มผู้แจ้ง ---- */
+let fix=null,sel='';
+$('#etypes').innerHTML=TYPES.map(t=>`<button type="button">${E(t)}</button>`).join('');
+$('#etypes').onclick=e=>{const b=e.target.closest('button');if(!b)return;[...$('#etypes').children].forEach(x=>x.classList.toggle('on',x===b));sel=b.textContent;gpsUi()};
+window.emTab=f=>{$('#ebx').style.display=f?'block':'none';$('#cbx').style.display=f?'none':'block';$('#tE').classList.toggle('on',!!f);$('#tC').classList.toggle('on',!f);if(f&&แผนที่แจ้งเหตุ)setTimeout(()=>แผนที่แจ้งเหตุ.invalidateSize(),120)};
+function gpsUi(){
+ const g=$('#egps');let ok=false;
+ if(!navigator.geolocation){g.className='egps bad';g.innerHTML='เครื่องนี้ไม่รองรับ GPS ส่งแจ้งเหตุผ่านหน้านี้ไม่ได้ โทร '+CALL0}
+ else if(!fix){}
+ else if(fix.acc>100){g.className='egps';g.textContent=`กำลังจับสัญญาณ GPS (ยังคลาดเคลื่อน ±${Math.round(fix.acc)} ม.) กรุณารอสักครู่`}
+ else{
+  const ผลเขต=ตรวจเขตรับผิดชอบ(fix.lat,fix.lng);
+  const ที่ตั้ง=ผลเขต.place?` ${ผลเขต.place}`:'';
+  const ของสถานี=ผลเขต.st?` · เขตรับผิดชอบ ${ข้อความสถานี(ผลเขต)}`:'';
+  if(ผลเขต.status==='near'){
+   g.className='egps near';
+   g.textContent=`พื้นที่ติดเขต: อยู่นอกเขต สภ.ลำปลายมาศ${ที่ตั้ง}${ของสถานี} ห่างแนวเขตประมาณ ${Math.round(ผลเขต.dist)} ม. (ไม่เกิน 500 ม.) รับแจ้งเหตุได้ · แม่นยำ ±${Math.round(fix.acc)} ม.`;
+   ok=true;
+  }else if(ผลเขต.status==='lpm'){
+   g.className='egps ok';
+   g.textContent=`อยู่ในเขตรับผิดชอบ สภ.ลำปลายมาศ (ต.${ผลเขต.tambon}) · แม่นยำ ±${Math.round(fix.acc)} ม.`;
+   ok=true;
+  }else{
+   g.className='egps bad';
+   const หมายเหตุ=ผลเขต.st?'':(ผลเขต.place?'ตำบลนี้ยังไม่ได้ตั้งค่าสถานีที่รับผิดชอบ':'พื้นที่นี้อยู่นอกพื้นที่ที่ระบบมีข้อมูล จึงระบุสถานีที่รับผิดชอบไม่ได้');
+   g.innerHTML=`<div><b>ขออภัย อยู่นอกเขตรับผิดชอบ สภ.ลำปลายมาศ (ห่างแนวเขตประมาณ ${Math.round(ผลเขต.dist)} ม. เกิน 500 ม.)</b></div>`+
+    `<div>${E((ผลเขต.place?'ที่ตั้ง'+ที่ตั้ง:'')+(ผลเขต.st?' · อยู่ในเขตรับผิดชอบ '+ผลเขต.st.ชื่อ:''))}${หมายเหตุ?`<br><small>${E(หมายเหตุ)}</small>`:''}</div>`+
+    `<div><a class="eb er" style="margin-top:6px" href="tel:191">📞 โทร 191</a>${ปุ่มโทรสถานี(ผลเขต)}</div>`;
+  }
+ }
+ อัปเดตหมุดบนแผนที่แจ้งเหตุ();
+ const sb=$('#esend');sb.disabled=!ok;sb.classList.toggle('zin',ok);
+ /* หมายเหตุใต้ปุ่ม: เมื่ออยู่นอกเขต สภ.ลำปลายมาศ แต่รู้ว่าสถานีใดรับผิดชอบ */
+ const nt=$('#enote');nt.innerHTML='';
+ if(fix&&fix.acc<=100&&navigator.geolocation){const r=ตรวจเขตรับผิดชอบ(fix.lat,fix.lng);
+  if(r.status!=='lpm'&&r.st){const k=r.st;nt.innerHTML='หมายเหตุ : อยู่ในเขตพื้นที่ที่รับผิดชอบของ :<br>'+E(k.ชื่อ+(k.จังหวัด?' (จ.'+k.จังหวัด+')':''))+(บรรทัดเบอร์สถานี(k)?'  '+บรรทัดเบอร์สถานี(k):'')}}
+}
+function gpsErr(e){if(fix&&e.code!==1)return; /* GPS หมดเวลาชั่วคราว (อยู่กับที่) ให้ใช้ตำแหน่งล่าสุดต่อ */
+ fix=null;const g=$('#egps');g.className='egps bad';g.innerHTML=(e.code===1?'ไม่ได้รับอนุญาตให้ใช้ตำแหน่ง จึงส่งแจ้งเหตุไม่ได้ กรุณาอนุญาตตำแหน่งในเบราว์เซอร์แล้วรีเฟรชหน้านี้ หรือโทร ':'จับสัญญาณ GPS ไม่ได้ ลองไปที่โล่งแล้วรีเฟรช หรือโทร ')+CALL0;$('#esend').disabled=true;$('#esend').classList.remove('zin');$('#enote').innerHTML=''}
+if(navigator.geolocation)navigator.geolocation.watchPosition(p=>{fix={lat:p.coords.latitude,lng:p.coords.longitude,acc:p.coords.accuracy,t:Date.now()};gpsUi()},gpsErr,{enableHighAccuracy:true,maximumAge:3000,timeout:25000});else gpsUi();
+เปิดแผนที่แจ้งเหตุ();
+$('#esend').onclick=async()=>{const err=m=>$('#eerr').textContent=m;err('');if($('#eweb').value)return;
+ const ph=$('#e_phone').value.replace(/[\s-]/g,'');
+ if(!sel)return err('กรุณาเลือกประเภทเหตุ');
+ if(!/^0\d{8,9}$/.test(ph))return err('กรอกเบอร์โทรให้ถูกต้อง เช่น 0812345678');
+ if(!fix||fix.acc>100||Date.now()-fix.t>60000)return err('ยังไม่มีตำแหน่ง GPS ที่แม่นยำพอ กรุณารอสักครู่');
+ const ผลเขต=ตรวจเขตรับผิดชอบ(fix.lat,fix.lng);
+  if(ผลเขต.status!=='lpm'&&ผลเขต.status!=='near')return err('ขออภัย อยู่นอกเขตรับผิดชอบ สภ.ลำปลายมาศ เกิน 500 ม. จากแนวเขต'+(ผลเขต.st?' (เขต '+ข้อความสถานี(ผลเขต)+')':'')+' กรุณาแจ้ง 191');
+ let dev=ls('edev');if(!dev){dev=Math.random().toString(36).slice(2)+Date.now().toString(36);ls('edev',dev)}
+ const b=$('#esend');b.disabled=true;b.textContent='กำลังส่ง...';
+ const หมายเหตุเขต=ผลเขต.status==='near'?`[พื้นที่ติดเขต${ผลเขต.place?' '+ผลเขต.place:' (นอกเขต)'}${ผลเขต.st?' เขต'+ผลเขต.st.ชื่อ:''} ห่างแนวเขต สภ.ลำปลายมาศ ~${Math.round(ผลเขต.dist)} ม.] `:'';
+ try{const r=await pub('emg_send',{data:{type:sel,detail:(หมายเหตุเขต+$('#e_detail').value.trim()).trim(),zone:ผลเขต.status==='near'?'ติดเขต':'ในเขต',zone_dist:Math.round(ผลเขต.dist||0),tambon:ผลเขต.tambon||'',place:ผลเขต.place||'',station:ผลเขต.st?ผลเขต.st.ชื่อ:'',phone:ph,lat:fix.lat,lng:fix.lng,acc:fix.acc,dev:dev,web:''}});
+  ls('emg',JSON.stringify({id:r.id,key:r.okey}));openView('rep',r.id,r.okey)}
+ catch(x){err(x instanceof TypeError||x instanceof SyntaxError?'ส่งไม่สำเร็จ ตรวจอินเทอร์เน็ตแล้วลองใหม่ หรือโทร '+CALL0.replace(/<[^>]+>/g,''):x.message)}
+ finally{b.innerHTML='<span class="eic">🚨</span> ส่งแจ้งเหตุ';gpsUi()}};
+/* ---- หน้าติดตามสด ---- */
+let V=null,timer=null;
+/* พิกัด สภ.ลำปลายมาศ = ตำแหน่งของผู้รับแจ้ง (ศูนย์) เสมอ ไม่ใช้ GPS จริงของคนรับแจ้ง */
+const STATION={lat:15.024528,lng:102.833571};
+function openView(role,id,key,rid,watch){if(V){clearInterval(timer);if(V.map)V.map.remove()}V={role,id,key,rid:rid||'',watch:!!watch,met:0,mk:{},fit:0};
+ $('#emv').classList.add('on');$('#emm').style.display='none';$('#emh').textContent='🚨 กำลังโหลด...';
+ const v=V;needL().catch(()=>{}).then(()=>{if(V!==v)return;if(role==='off'&&!v.rid&&!v.watch)return joinForm();loop()})}
+/* กันหน้าจอดับระหว่างปฏิบัติ เพื่อให้ตำแหน่งอัปเดตต่อเนื่อง (เบราว์เซอร์ที่รองรับ) */
+const awake=()=>{if(V&&document.visibilityState==='visible'&&navigator.wakeLock)navigator.wakeLock.request('screen').catch(()=>{})};
+document.addEventListener('visibilitychange',awake);
+function loop(){awake();clearInterval(timer);tick();timer=setInterval(tick,6000)}
+function joinForm(){$('#emh').textContent='🚨 เข้าร่วมปฏิบัติเหตุ';$('#emm').style.display='none';
+ const v=V;pub('emg_sync',{id:v.id,key:v.key}).then(d=>{if(V!==v||v.rid||v.watch)return;$('#emh').innerHTML=head(d);if(window.L){$('#emm').style.display='block';drawMap(d)}}).catch(()=>{});
+ $('#emb').innerHTML=`<p class="emst">เลือกหน้าที่ของคุณ</p><div class="fld"><label>หน้าที่</label><select id="j_duty">${DUTIES.map(d=>`<option>${E(d)}</option>`).join('')}</select></div><div class="fld"><label>เบอร์โทรของคุณ</label><input id="j_phone" type="tel" value="${E(ls('emgph'))}"></div><p id="j_err" style="color:#dc2626"></p><button class="eb eo big" id="j_ok">ยืนยันและเริ่มแชร์ตำแหน่ง</button><button class="eb eg big" id="j_watch">🏢 ศูนย์รับแจ้ง: ดูแผนที่อย่างเดียว (ไม่แชร์ GPS)</button>`;
+ /* เปิดอยู่ในเบราว์เซอร์ของแอพอื่นบน Android: มีปุ่มย้ายไป Chrome */
+ const ua=navigator.userAgent;
+ if(!window.AndroidApp&&/Android/.test(ua)&&/Line\/|FBAN|FBAV|; wv\)/.test(ua))$('#emb').insertAdjacentHTML('afterbegin',`<a class="eb big" style="display:block;text-align:center" href="intent://${location.host}${location.pathname}${location.search}#Intent;scheme=https;package=com.android.chrome;end">🌐 เปิดด้วย Chrome (แนะนำ)</a>`);
+ $('#j_watch').onclick=()=>{V.watch=true;loop()};
+ $('#j_ok').onclick=async()=>{const ph=$('#j_phone').value.replace(/[\s-]/g,'');try{const r=await pub('emg_join',{id:V.id,key:V.key,duty:$('#j_duty').value,phone:ph});V.rid=r.rid;ls('emgo_'+V.id,r.rid);ls('emgph',ph);loop()}catch(e){$('#j_err').textContent=e.message}}}
+async function tick(){if(!V||V.busy||(V.role==='off'&&!V.rid&&!V.watch))return;V.busy=1;
+ const g=V.watch?null:fix;
+ try{paint(await pub('emg_sync',{id:V.id,key:V.key,rid:V.rid,lat:g?g.lat:null,lng:g?g.lng:null,acc:g?Math.round(g.acc):0}))}
+ catch(e){if(/ไม่พบ|ไม่ถูกต้อง/.test(e.message)){clearInterval(timer);ls('emg',null);$('#emb').innerHTML=`<p class="emst">ไม่พบเหตุนี้</p><p>เหตุนี้อาจปิดและถูกเก็บเข้าระบบแล้ว</p><button class="eb" onclick="location.href='${BASE}'">ปิดหน้านี้</button>`}}
+ V.busy=0}
+const head=d=>`🚨 ${E(d.type)}<br><small>เบอร์ผู้แจ้ง ${tel(d.phone)}</small>`;
+const nav=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}`;
+/* หมุดบนแผนที่: ป้ายชื่อสั้น ๆ, แตะหมุดเพื่อดูพิกัดและนำทาง */
+function put(k,p,html,tip,s,dir){
+ const pop=`<b>${E(tip)}</b><br>พิกัด ${(+p.lat).toFixed(6)}, ${(+p.lng).toFixed(6)}<br><a target="_blank" rel="noopener" href="${nav(p)}">นำทางไปจุดนี้</a>`;
+ if(V.mk[k]){V.mk[k].setLatLng([p.lat,p.lng]).setTooltipContent(E(tip)).setPopupContent(pop);return}
+ const off={top:[0,-10],bottom:[0,10],left:[-10,0],right:[10,0]}[dir];
+ V.mk[k]=L.marker([p.lat,p.lng],{icon:L.divIcon({html,className:'',iconSize:[s,s],iconAnchor:[s/2,s/2]})}).addTo(V.map).bindTooltip(E(tip),{permanent:true,direction:dir,offset:off}).bindPopup(pop)}
+function drawMap(d){
+ if(!window.L)return;
+ const st=(d.cfg&&d.cfg.station)||STATION;
+ if(!V.map){
+  V.map=L.map('emm');
+  /* ใช้แผนที่ Esri: OpenStreetMap บล็อก (403) เมื่อเปิดไฟล์จากเครื่องโดยตรง */
+  const T=n=>L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/${n}/MapServer/tile/{z}/{y}/{x}`,{maxZoom:19,maxNativeZoom:18,attribution:'© Esri'});
+  const road=T('World_Street_Map').addTo(V.map);L.control.layers({'ถนน':road,'ดาวเทียม':T('World_Imagery')}).addTo(V.map);
+  วาดเส้นเขตตำบลบนแผนที่(V.map);
+  V.map.setView([d.scene.lat,d.scene.lng],17)}
+ V.map.invalidateSize();
+ put('s',d.scene,'<div class="emdot"></div>','📍 จุดแจ้งเหตุ',18,'top');
+ put('st',st,'<div style="font-size:24px;line-height:28px;text-align:center">🏢</div>','ศูนย์รับแจ้ง สภ.ลำปลายมาศ',28,'left');
+ /* ผู้แจ้ง: แสดงแยกเมื่อขยับออกจากจุดแจ้งเหตุเกิน 25 ม. */
+ const me=V.role==='rep'&&fix?fix:d.rep;
+ if(me&&(me.age==null||me.age<180)&&dist(me,d.scene)>25)put('r',me,'<div class="emcar emme"></div>',V.role==='rep'?'คุณ':'ผู้แจ้ง',16,'bottom');
+ else if(V.mk.r){V.mk.r.remove();delete V.mk.r}
+ const live=d.offs.filter(o=>o.lat!=null);
+ d.offs.forEach((o,i)=>{if(o.lat!=null)put('o'+i,o,'<div class="emcar"></div>',`🚓 ${o.duty}`,16,'bottom')});
+ /* จัดมุมมองใหม่เมื่อจำนวนเจ้าหน้าที่บนแผนที่เปลี่ยน: เห็นจุดเหตุ ศูนย์ และผู้ปฏิบัติพร้อมกัน */
+ if(V.fit!==live.length+1){V.fit=live.length+1;V.map.fitBounds([d.scene,st,...live].map(p=>[p.lat,p.lng]),{padding:[50,50],maxZoom:17})}}
+function paint(d){
+ const rep=V.role==='rep',live=d.status==='รับเหตุแล้ว';
+ $('#emh').innerHTML=head(d);
+ if(window.L){$('#emm').style.display='block';drawMap(d)}
+ if(rep&&live&&!V.met&&fix&&fix.acc<=100&&d.offs.some(o=>o.lat!=null&&o.age<90&&o.acc<=100&&dist(fix,o)<=d.cfg.meet)){V.met=1;siren(true,60000)}
+ let h='';
+ if(d.closed){clearInterval(timer);siren(false);ls('emg',null);h=`<p class="emst">${d.status==='ปิดเหตุ'?'ปิดเหตุแล้ว':'ปิดเรื่องแล้ว'}</p><button class="eb" onclick="location.href='${BASE}'">ปิดหน้านี้</button>`}
+ else if(!live){h=`<p class="emst">⏳ รอรับเหตุ</p><p>ส่งเหตุถึงเจ้าหน้าที่แล้ว กรุณาเปิดหน้านี้ค้างไว้และรอรับสายโทรกลับ</p><div class="emcall">${tel(d.cfg.radio)} <small>ศูนย์วิทยุ</small><br>${tel(d.cfg.mobile)} <small>มือถือเจ้าหน้าที่</small></div>`+(rep?`<button class="eb eg" onclick="emClose()">ยกเลิกการแจ้งเหตุ</button>`:'')}
+ else{h=rep&&V.met?`<p class="emst" style="color:#16a34a">✅ เจ้าหน้าที่ถึงแล้ว</p><button class="eb eo big" onclick="emClose('meet')">พบเจ้าหน้าที่แล้ว</button>`:`<p class="emst">🚓 รับเหตุแล้ว${rep?' เจ้าหน้าที่กำลังมา':''}</p>`;
+  h+=`<div style="margin-top:6px">${d.offs.length?d.offs.map(o=>`• ${E(o.duty)} ${tel(o.phone)}${o.lat==null?' <small>(รอตำแหน่ง)</small>':''}`).join('<br>'):'<small>ยังไม่มีเจ้าหน้าที่ยืนยันหน้าที่</small>'}</div><button class="eb er" onclick="emClose()">ปิดเหตุ</button>`;
+  if(rep)h+='<p><small>กรุณาเปิดหน้านี้ค้างไว้จนกว่าเจ้าหน้าที่จะมาถึง</small></p>'}
+ $('#emb').innerHTML=h}
+window.emClose=async how=>{if(how!=='meet'&&!confirm('ยืนยันปิดเหตุนี้?'))return;try{await pub('emg_close',{id:V.id,key:V.key,how:how||''});siren(false);tick()}catch(e){alert(e.message)}};
+/* ---- เริ่มต้น: เปิดจากลิงก์ ?e=รหัส.คีย์ (เจ้าหน้าที่/ศูนย์) หรือกลับมาดูเหตุที่ตัวเองแจ้งค้างไว้ ---- */
+const P=new URLSearchParams(location.search),q=P.get('e'),w=P.get('w')==='1';
+if(q){const i=q.lastIndexOf('.'),id=q.slice(0,i);openView('off',id,q.slice(i+1),w?'':ls('emgo_'+id),w)}
+else{let s=null;try{s=JSON.parse(ls('emg')||'null')}catch(e){}if(s&&s.id)openView('rep',s.id,s.key)}
+})();
+</script>
+<div id="instbar"><span id="insttx">ติดตั้งแอพลงหน้าจอมือถือ</span><button type="button" id="instgo">ติดตั้ง</button><button type="button" class="g" id="instx" aria-label="ปิด">✕</button></div>
+<script>
+(()=>{const bar=document.getElementById('instbar'),tx=document.getElementById('insttx'),go=document.getElementById('instgo'),x=document.getElementById('instx');
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+let ev=null;const dis=()=>{try{return localStorage.getItem('instDismiss')==='1'}catch(e){return false}};
+x.onclick=()=>{bar.style.display='none';try{localStorage.setItem('instDismiss','1')}catch(e){}};
+if(standalone||dis())return;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;bar.style.display='flex'});
+go.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(e){}ev=null;bar.style.display='none'};
+addEventListener('appinstalled',()=>{bar.style.display='none'});
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+if(ios){tx.innerHTML='ติดตั้งแอพ: กดปุ่มแชร์ <b>⬆︎</b> แล้วเลือก <b>เพิ่มลงในหน้าจอโฮม</b>';go.style.display='none';setTimeout(()=>{bar.style.display='flex'},1500)}
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http')){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+</body></html>
